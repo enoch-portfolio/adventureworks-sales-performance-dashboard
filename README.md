@@ -87,3 +87,4 @@ Use the report controls to explore the data:
 - Navigate between Overview, Products, Customers, and Returns.
 - Compare product performance and customer segments.
 - Review return trends and product-level return impact.
+
